@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #001f3f;
+    color: #333;
+}
+
+.page-header {
+    background: #0E2C4E;
+    color: white;
+    padding: 40px 20px;
+    margin-bottom: 30px;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.header-left {
+    flex: 1;
+}
+
+.account {
+    font-size: 12px;
+    color: #7dd3fc;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #bfdbfe;
+}
+
+.header-right {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-header {
+    background-color: #1e3a5f;
+    color: white;
+    border: 1px solid #3b82f6;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.btn-header:hover {
+    background-color: #3b82f6;
+    border-color: #1e3a5f;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 50px 20px;
+    min-height: calc(100vh - 300px);
+}
+
+.filter-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.tab-btn {
+    background-color: transparent;
+    color: #60a5fa;
+    border: 1px solid #3b82f6;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    text-transform: capitalize;
+}
+
+.tab-btn:hover {
+    background-color: #1e3a5f;
+    color: white;
+}
+
+.tab-btn.active {
+    background-color: #3b82f6;
+    color: white;
+    border-color: #3b82f6;
+}
+
+.orders {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table {
+    width: 100%;
+}
+
+.thead {
+    background-color: #001f3f;
+    color: white;
+}
+
+.table th {
+    padding: 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table td {
+    padding: 16px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.table tbody tr {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.table tbody tr.expanded {
+    background-color: #add1f4;
+}
+
+.order-id {
+    color: #3b82f6;
+    font-weight: 600;
+}
+
+.service-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.service-tag {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    border: 1px solid #0369a1;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+    border: 1px solid;
+}
+
+.status-in-progress {
+    background-color: #e9d5ff;
+    color: #7e22ce;
+    border-color: #7e22ce;
+}
+
+.status-completed {
+    background-color: #d1fae5;
+    color: #059669;
+    border-color: #059669;
+}
+
+.status-current {
+    background-color: #fef3c7;
+    color: #d97706;
+    border-color: #d97706;
+}
+
+.expanded-details {
+    display: none;
+    padding: 20px 16px;
+    background-color: #f0f4f8;
+    border-top: 1px solid #e5e7eb;
+}
+
+.expanded-details.show {
+    display: block;
+    width: 100%;
+}
+
+.details-row {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.detail-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #6b7280;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.detail-value {
+    font-size: 14px;
+    color: #1f2937;
+    font-weight: 500;
+}
+
+footer {
+    background-color: #0E2C4E;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 0;
+}
+
+#dateRange {
+    margin-left: auto;
+}
+
+#dateRange::placeholder {
+    color: #60a5fa;
+    opacity: 1;
+}
+
+#dateRange:focus::placeholder {
+    color: white;
+}

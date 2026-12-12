@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order History - Thunder Dry</title>
+    <link rel="stylesheet" href="../static/css/order_history.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+
+<body>
+    <div class="page-header">
+        <div class="header-content">
+            <div class="header-left">
+
+                <h1>Order History</h1>
+                <p class="subtitle">View, track, and manage all your past and current orders.</p>
+            </div>
+            <div class="header-right">
+                <button class="btn-header" onclick="window.location.href='home.html'">Home</button>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="filter-tabs">
+            <button class="tab-btn active" data-filter="all">All Orders</button>
+            <button class="tab-btn" data-filter="in-progress">In Progress</button>
+            <button class="tab-btn" data-filter="completed">Completed</button>
+            <input type="text" id="dateRange" class="tab-btn" placeholder="Select Date Range">
+        </div>
+        <div class="orders">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ORDER ID</th>
+                        <th>DESCRIPTION / SERVICES</th>
+                        <th>ORDER DATE</th>
+                        <th>STATUS</th>
+                    </tr>
+                </thead>
+                <tbody id="ordersTableBody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 Thunder Dry. All rights reserved.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="../static/js/order_history.js?v=1001"></script>
+</body>
+
+</html>

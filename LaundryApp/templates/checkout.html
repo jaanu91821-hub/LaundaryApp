@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Review your selected Thunder Dry laundry services and total price.">
+
+    <title>Checkout | Thunder Dry</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../static/css/home.css">
+    <link rel="stylesheet" href="../static/css/checkout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+
+    <!-- NAVBAR - SAME STYLE AS HOME PAGE -->
+    <nav class="navbar">
+
+        <div class="logo-container">
+            <a href="home.html" class="logo-link">
+                <img src="../static/images/logo.png" class="logo-img" alt="Thunder Dry Logo">
+            </a>
+
+            <div class="logo-text">
+                <span class="main-title">𝐓𝐡𝐮𝐧𝐝𝐞𝐫 𝐃𝐫𝐲</span>
+                <span class="sub-title">𝕃𝕒𝕦𝕟𝕕𝕣𝕪. 𝔻𝕣𝕪 ℂ𝕝𝕖𝕒𝕟𝕚𝕟𝕘.</span>
+            </div>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="home.html">𝙷𝚘𝚖𝚎</a></li>
+            <li><a href="order_history.html">My Orders</a></li>
+
+        </ul>
+
+        <div class="hamburger" id="hamburgerBtn" onclick="toggleMenu()" role="button" tabindex="0"
+            aria-label="Toggle navigation menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <div class="profile" onclick="toggleSidebar()" role="button" tabindex="0" aria-label="Open profile menu">
+            👤</div>
+
+    </nav>
+
+    <!-- SIDEBAR - SAME STYLE AS HOME PAGE -->
+    <div id="sidebar" class="sidebar">
+
+        <div class="profile-card">
+            <p>My Account</p>
+        </div>
+
+        <ul class="menu">
+            <li onclick="logoutUser()">
+                Logout
+            </li>
+        </ul>
+
+    </div>
+
+
+    <!-- Checkout Content -->
+    <main class="main-wrapper">
+
+        <div class="page-header">
+            <h1 class="page-title">Order Details</h1>
+
+            <p class="page-subtitle">
+                Review your selected services and total price.
+            </p>
+        </div>
+
+        <div class="checkout-container centered">
+
+            <!-- Selected Services and Total -->
+            <div class="card summary-card" id="card-order-details">
+
+                <div class="card-header">
+                    <h2>Selected Services</h2>
+                </div>
+
+                <div id="servicesList" class="services-list" aria-live="polite">
+                    <p>Loading selected services...</p>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-row total-price-row">
+                    <strong>Total Price</strong>
+
+                    <strong id="totalPrice" class="summary-value">
+                        ₹0.00
+                    </strong>
+                </div>
+
+            </div>
+
+            <!-- Confirm Order -->
+            <button class="confirm-btn" id="confirmBtn" type="button" onclick="confirmOrder()">
+
+                <span id="confirmBtnText">Confirm Order</span>
+
+                <span id="confirmBtnSpinner" class="spinner hidden"></span>
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- Order Success Popup -->
+    <div id="orderPopup" class="popup hidden" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+
+        <div class="popup-content">
+
+            <h2 id="popupTitle">Order Placed!</h2>
+
+            <p>Your order has been successfully placed.</p>
+
+            <p id="popupOrderId"></p>
+
+            <button type="button" onclick="closePopup()">
+                View My Orders
+            </button>
+
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../static/js/checkout.js?v=1001"></script>
+
+</body>
+
+</html>

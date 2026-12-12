@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thunder Dry - Login Page</title>
+
+    <link rel="stylesheet" href="../static/css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- <a href="home.html" class="home-btn">
+        <i class="fa-solid fa-house"></i> Home
+    </a> -->
+
+    <div class="container">
+        <canvas id="bubbleCanvas"></canvas>
+
+        <!-- LEFT SECTION -->
+        <div class="left">
+
+            <img class="logo-img" src="../static/images/logo.png" alt="Logo">
+
+            <h1 class="app-name">𝐓𝐡𝐮𝐧𝐝𝐞𝐫 𝐃𝐫𝐲</h1>
+
+            <p class="about">
+                𝙻𝚊𝚞𝚗𝚍𝚛𝚢 𝚖𝚊𝚍𝚎 𝚎𝚊𝚜𝚢 𝚠𝚒𝚝𝚑 𝚃𝚑𝚞𝚗𝚍𝚎𝚛 𝙳𝚛𝚢'𝚜 𝙼𝚊𝚐𝚒𝚌.<br>
+                𝙵𝚛𝚘𝚖 𝚖𝚎𝚜𝚜𝚢 𝚝𝚘 𝚏𝚛𝚎𝚜𝚑, 𝚒𝚗𝚜𝚝𝚊𝚗𝚝𝚕𝚢.<br>
+                𝚂𝚙𝚎𝚎𝚍, 𝚌𝚊𝚛𝚎, 𝚊𝚗𝚍 𝚜𝚙𝚊𝚛𝚔𝚕𝚎 𝚒𝚗 𝚎𝚟𝚎𝚛𝚢 𝚠𝚊𝚜𝚑.<br>
+                𝚈𝚘𝚞𝚛 𝚝𝚒𝚖𝚎 𝚖𝚊𝚝𝚝𝚎𝚛𝚜 — 𝚠𝚎 𝚑𝚊𝚗𝚍𝚕𝚎 𝚕𝚊𝚞𝚗𝚍𝚛𝚢.
+            </p>
+
+            <p class="tagline">
+                <strong>
+                    𝙻𝚘𝚐 𝚒𝚗 𝚝𝚘 𝚝𝚛𝚊𝚌𝚔 𝚢𝚘𝚞𝚛 𝚕𝚊𝚞𝚗𝚍𝚛𝚢,
+                    𝚖𝚊𝚗𝚊𝚐𝚎 𝚘𝚛𝚍𝚎𝚛𝚜 𝚊𝚗𝚍 𝚎𝚗𝚓𝚘𝚢
+                    𝚊 𝚏𝚛𝚎𝚜𝚑𝚎𝚛, 𝚜𝚒𝚖𝚙𝚕𝚎𝚛 𝚕𝚒𝚏𝚎.
+                </strong>
+            </p>
+
+        </div>
+
+        <!-- RIGHT SECTION -->
+        <div class="right">
+            <div class="card">
+
+                <div class="owl">
+                    <div class="eye">
+                        <div class="pupil"></div>
+                    </div>
+                    <div class="eye">
+                        <div class="pupil"></div>
+                    </div>
+                </div>
+
+                <h2 class="sign-in">𝑺𝘪𝒈𝘯 𝒊𝘯</h2>
+
+                <p class="subtitle">
+                    𝖢𝗈𝗇𝗍𝗂𝗇𝗎𝖾 𝗐𝗂𝗍𝗁 𝗒𝗈𝗎𝗋 𝖾𝗆𝖺𝗂𝗅
+                </p>
+
+                <form id="loginForm" novalidate>
+
+                    <input type="text" id="identifier" placeholder="𝚎.𝚐.𝚞𝚜𝚎𝚛𝟷𝟸𝟹@gmail.com"
+                        autocomplete="username" aria-label="Username, phone or email">
+
+                    <p class="error" id="identifierError"></p>
+
+                    <div class="password-wrapper">
+                        <input type="password" id="password" placeholder="𝙴𝚗𝚝𝚎𝚛 𝚢𝚘𝚞𝚛 𝚙𝚊𝚜𝚜𝚠𝚘𝚛𝚍"
+                            autocomplete="current-password" aria-label="Password">
+
+                        <span id="togglePassword" role="button" tabindex="0" aria-label="Show password">
+                            <i class="fa-solid fa-eye-slash"></i>
+                        </span>
+                    </div>
+
+                    <p class="error" id="passwordError"></p>
+                    <br>
+
+
+
+                    <button type="submit" class="btn" id="loginButton">
+                        𝗟𝝝𝗚𝝞𝝥 →
+                    </button>
+
+
+
+
+
+                </form>
+
+                <p id="apiError" class="error center" role="status"></p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="../static/js/login.js?v=2" defer></script>
+</body>
+
+</html>

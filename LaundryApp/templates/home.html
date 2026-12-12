@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Thunder Dry - Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="../static/images/logo.png" class="logo-img" />
+            <div class="logo-text">
+                <span class="main-title">𝐓𝐡𝐮𝐧𝐝𝐞𝐫 𝐃𝐫𝐲</span>
+                <span class="sub-title">𝕃𝕒𝕦𝕟𝕕𝕣𝕪. 𝔻𝕣𝕪 ℂ𝕝𝕖𝕒𝕟𝕚𝕟𝕘.</span>
+            </div>
+        </div>
+
+        <ul class="nav-links">
+            <li class="active"><a href="home.html">𝙷𝚘𝚖𝚎</a></li>
+            <li><a href="order_history.html">My Orders</a></li>
+
+
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <div class="profile" onclick="toggleSidebar()">👤</div>
+    </nav>
+
+    <!-- SIDEBAR -->
+    <div id="sidebar" class="sidebar">
+        <div class="profile-card">
+
+        </div>
+
+        <ul class="menu">
+            <li onclick="logoutUser()">𝐿𝑜𝑔𝑜𝑢𝑡</li>
+        </ul>
+    </div>
+
+
+    <div class="main-content">
+        <!-- SERVICES SECTION -->
+        <div class="services">
+            <h2 class="step animate"><b>ЅТЕР 1 ОҒ 3</b></h2><br>
+
+            <h2 class="animate">𝐖𝐚𝐧𝐭 𝐘𝐨𝐮𝐫 𝐂𝐥𝐨𝐭𝐡𝐞𝐬 𝐭𝐨 𝐅𝐞𝐞𝐥 𝐁𝐫𝐚𝐧𝐝 𝐍𝐞𝐰?</h2>
+
+            <p class="subtitle animate">
+                ᴛᴀᴘ ᴏɴᴇ ᴏʀ ᴍᴏʀᴇ ꜱᴇʀᴠɪᴄᴇꜱ ʙᴇʟᴏᴡ — ᴡᴇ'ʟʟ ᴅᴏ ᴛʜᴇ ʀᴇꜱᴛ!
+            </p>
+
+            <div class="card-container" id="servicesContainer"></div>
+        </div>
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="bottom-bar">
+        <div id="selectedItems"></div>
+        <button id="proceedBtn" disabled>𝑷𝑟𝒐𝑐𝒆𝑒𝒅 (0) →</button>
+    </div>
+    <section class="steps-section">
+
+        <p class="mini-title">
+        <h2>𝐄𝐟𝐟𝐨𝐫𝐭𝐥𝐞𝐬𝐬 𝐅𝐥𝐨𝐰</2>
+            </p>
+            <h2 class="main-title">𝙳𝚘𝚗𝚎 𝚒𝚗 𝟺 𝚀𝚞𝚒𝚌𝚔 𝙼𝚘𝚟𝚎𝚜</h2>
+
+
+            <div class="steps-line"></div>
+
+            <div class="steps-container">
+
+                <div class="step-card">
+                    <div class="icon-circle"><i class="fa-solid fa-mobile-screen"></i><img
+                            src="../static/images/booking.gif" />
+                    </div>
+                    <h3>𝗤𝘂𝗶𝗰𝗸 𝗕𝗼𝗼𝗸𝗶𝗻𝗴 </h3>
+                    <p>
+                    <h4>𝖯𝗂𝖼𝗄 𝗒𝗈𝗎𝗋 𝗌𝖾𝗋𝗏𝗂𝖼𝖾, 𝗌𝖾𝗍 𝖺 𝗍𝗂𝗆𝖾 𝖺𝗇𝖽 𝗌𝖼𝗁𝖾𝖽𝗎𝗅𝖾 𝗒𝗈𝗎𝗋
+                        𝗉𝗂𝖼𝗄𝗎𝗉.</h4>
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <div class="icon-circle"><i class="fa-solid fa-truck"></i><img src="../static/images/pickup.gif" />
+                    </div>
+                    <h3>𝗗𝗼𝗼𝗿𝘀𝘁𝗲𝗽 𝗣𝗶𝗰𝗸𝘂𝗽</h3>
+                    <p>
+                    <h4>𝖶𝖾 𝗉𝗂𝖼𝗄 𝗎𝗉 𝗒𝗈𝗎𝗋 𝗅𝖺𝗎𝗇𝖽𝗋𝗒 𝗋𝗂𝗀𝗁𝗍 𝖿𝗋𝗈𝗆 𝗒𝗈𝗎𝗋 𝗁𝗈𝗆𝖾.</h4>
+                    </p>
+                </div>
+
+
+                <div class="step-card">
+                    <div class="icon-circle"><i class="fa-solid fa-soap"></i><img src="../static/images/washing.gif" />
+                    </div>
+                    <h3>𝗣𝗿𝗼 𝗪𝗮𝘀𝗵</h3>
+                    <p>
+                    <h4>𝖢𝗅𝗈𝗍𝗁𝖾𝗌 𝖾𝗑𝗉𝖾𝗋𝗍𝗅𝗒 𝗐𝖺𝗌𝗁𝖾𝖽, 𝖽𝗋𝗂𝖾𝖽 𝖺𝗇𝖽 𝖿𝗈𝗅𝖽𝖾𝖽.</h4>
+                    </p>
+                </div>
+
+
+                <div class="step-card">
+                    <div class="icon-circle"><i class="fa-solid fa-box"></i><img src="../static/images/delivery.gif" />
+                    </div>
+                    <h3>𝗦𝘄𝗶𝗳𝘁 𝗗𝗲𝗹𝗶𝘃𝗲𝗿𝘆</h3>
+                    <p>
+                    <h4>𝖢𝗅𝖾𝖺𝗇 𝖼𝗅𝗈𝗍𝗁𝖾𝗌 𝖽𝖾𝗅𝗂𝗏𝖾𝗋𝖾𝖽, 𝖿𝖺𝗌𝗍 𝖺𝗇𝖽 𝖿𝗋𝖾𝗌𝗁.</h4>
+                    </p>
+                </div>
+
+            </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-left">
+            <div>
+                𝐓𝐡𝐮𝐧𝐝𝐞𝐫 𝐃𝐫𝐲 <br>
+                𝕊𝕡𝕒𝕣𝕜 ℂ𝕝𝕖𝕒𝕟, 𝔼𝕧𝕖𝕣𝕪 𝕃𝕠𝕒𝕕.
+            </div>
+        </div>
+
+        <div>© 𝟐𝟎𝟐𝟔 𝐓𝐡𝐮𝐧𝐝𝐞𝐫 𝐃𝐫𝐲 | 𝐀𝐥𝐥 𝐑𝐢𝐠𝐡𝐭𝐬 𝐑𝐞𝐬𝐞𝐫𝐯𝐞𝐝</div>
+
+        <div class="footer-right">
+            <h4>𝙁𝙤𝙡𝙡𝙤𝙬 𝙐𝙨 </h4>
+            <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../static/js/home.js?v=555"></script>
+</body>
+
+</html>
